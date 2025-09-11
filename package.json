@@ -1,0 +1,20 @@
+{
+  "name": "youp",
+  "email": "rop@ropsoft.cloud",
+  "version": "1.2.1",
+  "bin": {
+    "youp": "src/youp"
+  },
+  "type": "module",
+  "author": "ropsoft",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rop7/youp.git"
+  },
+  "license": "ISC",
+  "description": "Package for direct video/audio downloading",
+  "node_deb": {
+    "init": "none"
+  },
+  "aptdeps": []
+}
