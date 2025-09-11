@@ -32,7 +32,7 @@ MAINTAINER="$AUTHOR <$EMAIL>"
 DIST_DIR="./dist"
 DEB_DIR="./dist/deb"
 BIN_DIR="$DEB_DIR/usr/bin"
-INSTALL_DIR="$DEB_DIR/usr/share/rsp/$PACKAGE_NAME"
+INSTALL_DIR="$DEB_DIR/usr/share/$PACKAGE_NAME"
 
 echo "Limpando builds anteriores e preparando diretórios..."
 
@@ -51,15 +51,15 @@ echo "Copiando arquivos do projeto..."
 
 echo "Criando script de inicialização..."
 
-    echo ./usr/share/rsp/$PACKAGE_NAME/$BIN_PATH
+    echo ./usr/share/$PACKAGE_NAME/$BIN_PATH
     echo $BIN_DIR/$BIN_NAME
 
-    # ln -s ./usr/share/rsp/$PACKAGE_NAME/$BIN_PATH ./$BIN_DIR/$BIN_NAME
+    # ln -s ./usr/share/$PACKAGE_NAME/$BIN_PATH ./$BIN_DIR/$BIN_NAME
 
     echo "#!/bin/bash" > "$BIN_DIR/$BIN_NAME"
-    echo "cd \"/usr/share/rsp/$PACKAGE_NAME\"" >> "$BIN_DIR/$BIN_NAME"
+    echo "cd \"/usr/share/$PACKAGE_NAME\"" >> "$BIN_DIR/$BIN_NAME"
     # echo "exec ./$BIN_PATH \"\$@\"" >> "$BIN_DIR/$BIN_NAME"
-    echo "exec /usr/share/rsp/$PACKAGE_NAME/$BIN_PATH \"\$@\"" >> "$BIN_DIR/$BIN_NAME"
+    echo "exec /usr/share/$PACKAGE_NAME/$BIN_PATH \"\$@\"" >> "$BIN_DIR/$BIN_NAME"
     chmod +x "$BIN_DIR/$BIN_NAME"
     
 
